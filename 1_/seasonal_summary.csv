@@ -1,0 +1,8 @@
+﻿Komponen,Fs,Kekuatan,Q1 (%),Q2 (%),Q3 (%),Q4 (%),Puncak,Palung,Metode
+PDB Total,0.716,★ Kuat,-1.84,1.08,1.76,-0.99,Q3,Q1,STL (robust)
+Konsumsi RT,0.309,△ Moderat,-0.89,0.05,1.07,-0.23,Q3,Q1,STL (robust)
+Pemerintah,0.967,★ Kuat,-32.2,3.43,-3.33,32.87,Q4,Q1,STL (robust)
+Investasi (PMTDB),0.811,★ Kuat,-3.87,-1.53,2.07,3.36,Q4,Q1,STL (robust)
+Perubahan Inventori,0.855,★ Kuat,46.89,71.41,-2.25,-117.92,Q2,Q4,STL (robust)
+Ekspor,0.451,△ Moderat,-3.7,-1.86,1.94,3.7,Q4,Q1,STL (robust)
+Impor,0.479,△ Moderat,-4.06,0.42,-1.39,5.16,Q4,Q1,STL (robust)

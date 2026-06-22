@@ -1,0 +1,5 @@
+﻿variabel,koefisien,std_error,t_stat,p_value
+intercept,0.862665,0.123276,6.9978,0.0
+gr_C_RT,0.697768,0.0448,15.5752,0.0
+gr_PMTDB,0.164786,0.030381,5.424,0.0
+gr_NET_X,-4.7e-05,4.1e-05,-1.13,0.2632

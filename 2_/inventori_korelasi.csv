@@ -1,0 +1,19 @@
+﻿komponen,lag,pearson_r,p_value,signifikan
+Growth PDB,-1,-0.1898,0.7598,Tidak
+Growth PDB,0,-0.0114,0.9855,Tidak
+Growth PDB,1,0.4493,0.5507,Tidak
+Growth RT,-1,-0.5465,0.3405,Tidak
+Growth RT,0,0.3726,0.5368,Tidak
+Growth RT,1,0.8759,0.1241,Tidak
+Growth PMTDB,-1,0.6065,0.2782,Tidak
+Growth PMTDB,0,-0.2333,0.7056,Tidak
+Growth PMTDB,1,-0.0631,0.9369,Tidak
+Growth Ekspor,-1,0.7481,0.1459,Tidak
+Growth Ekspor,0,-0.0668,0.915,Tidak
+Growth Ekspor,1,-0.8336,0.1664,Tidak
+Growth Impor,-1,0.1546,0.8039,Tidak
+Growth Impor,0,0.4087,0.4945,Tidak
+Growth Impor,1,0.1766,0.8234,Tidak
+Share INVT,-1,-0.4688,0.2413,Tidak
+Share INVT,0,0.998,0.0,Ya
+Share INVT,1,-0.4498,0.2635,Tidak
